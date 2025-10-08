@@ -1,0 +1,101 @@
+id,vendedor,sede,producto,cantidad,precio_unitario,precio_total,fecha
+1,Laura Gómez,Bucaramanga,Teclado,7,120000,840000,2025-10-08
+2,Laura Gómez,Barranquilla,Teclado,5,120000,600000,2025-09-07
+3,David Fernandez,Cali,Mouse,9,40000,360000,2025-10-13
+4,David Fernandez,Cali,Impresora,2,600000,1200000,2025-10-07
+5,Carlos Pérez,Bogotá,Audífonos,10,150000,1500000,2025-09-19
+6,Laura Gómez,Medellín,Portátil,7,3500000,24500000,2025-09-29
+7,David Fernandez,Barranquilla,Audífonos,3,150000,450000,2025-09-18
+8,Carlos Pérez,Bucaramanga,Mouse,5,40000,200000,2025-10-26
+9,Juan Morales,Cali,Teclado,2,120000,240000,2025-09-02
+10,Juan Morales,Cali,Impresora,8,600000,4800000,2025-09-07
+11,Juan Morales,Barranquilla,Portátil,2,3500000,7000000,2025-10-07
+12,Ana Ruiz,Barranquilla,Teclado,5,120000,600000,2025-10-19
+13,Ana Ruiz,Barranquilla,Audífonos,10,150000,1500000,2025-09-11
+14,Laura Gómez,Barranquilla,Disco Duro,1,300000,300000,2025-10-14
+15,David Fernandez,Medellín,Tablet,6,1200000,7200000,2025-10-26
+16,Laura Gómez,Bogotá,Tablet,8,1200000,9600000,2025-10-01
+17,David Fernandez,Bucaramanga,Monitor,5,900000,4500000,2025-09-08
+18,Sofía Hernández,Bogotá,Monitor,3,900000,2700000,2025-10-11
+19,Laura Gómez,Bogotá,Teclado,10,120000,1200000,2025-09-16
+20,Laura Gómez,Bogotá,Monitor,5,900000,4500000,2025-09-29
+21,Laura Gómez,Bucaramanga,Memoria USB,1,60000,60000,2025-09-25
+22,Carlos Pérez,Bogotá,Portátil,9,3500000,31500000,2025-10-05
+23,Carlos Pérez,Medellín,Webcam,5,250000,1250000,2025-09-03
+24,Laura Gómez,Barranquilla,Audífonos,5,150000,750000,2025-10-25
+25,Carlos Pérez,Bogotá,Audífonos,5,150000,750000,2025-09-01
+26,Carlos Pérez,Barranquilla,Memoria USB,7,60000,420000,2025-09-02
+27,Sofía Hernández,Cali,Webcam,2,250000,500000,2025-10-14
+28,Sofía Hernández,Cali,Webcam,6,250000,1500000,2025-09-10
+29,Juan Morales,Bucaramanga,Portátil,6,3500000,21000000,2025-10-06
+30,Laura Gómez,Bucaramanga,Mouse,7,40000,280000,2025-09-05
+31,Ana Ruiz,Barranquilla,Disco Duro,10,300000,3000000,2025-09-27
+32,Juan Morales,Medellín,Audífonos,2,150000,300000,2025-09-29
+33,David Fernandez,Bucaramanga,Impresora,1,600000,600000,2025-09-12
+34,Carlos Pérez,Bucaramanga,Tablet,9,1200000,10800000,2025-09-05
+35,Juan Morales,Cali,Teclado,5,120000,600000,2025-09-01
+36,Juan Morales,Bucaramanga,Audífonos,5,150000,750000,2025-10-29
+37,Laura Gómez,Cali,Memoria USB,5,60000,300000,2025-09-05
+38,Sofía Hernández,Barranquilla,Tablet,10,1200000,12000000,2025-09-20
+39,Carlos Pérez,Cali,Teclado,3,120000,360000,2025-10-08
+40,Sofía Hernández,Cali,Monitor,5,900000,4500000,2025-09-28
+41,Sofía Hernández,Barranquilla,Webcam,9,250000,2250000,2025-10-12
+42,David Fernandez,Medellín,Monitor,4,900000,3600000,2025-10-11
+43,Laura Gómez,Bucaramanga,Disco Duro,7,300000,2100000,2025-09-26
+44,Ana Ruiz,Barranquilla,Mouse,4,40000,160000,2025-09-23
+45,David Fernandez,Cali,Portátil,2,3500000,7000000,2025-10-30
+46,Carlos Pérez,Cali,Memoria USB,10,60000,600000,2025-10-01
+47,Laura Gómez,Barranquilla,Portátil,10,3500000,35000000,2025-10-29
+48,Juan Morales,Bucaramanga,Impresora,2,600000,1200000,2025-09-20
+49,Sofía Hernández,Medellín,Tablet,1,1200000,1200000,2025-09-10
+50,Sofía Hernández,Medellín,Memoria USB,6,60000,360000,2025-09-03
+51,David Fernandez,Cali,Audífonos,1,150000,150000,2025-10-26
+52,Ana Ruiz,Barranquilla,Memoria USB,4,60000,240000,2025-09-28
+53,Juan Morales,Barranquilla,Mouse,4,40000,160000,2025-09-09
+54,Laura Gómez,Cali,Portátil,8,3500000,28000000,2025-09-30
+55,David Fernandez,Medellín,Monitor,5,900000,4500000,2025-09-18
+56,Sofía Hernández,Cali,Impresora,3,600000,1800000,2025-09-17
+57,Ana Ruiz,Barranquilla,Impresora,4,600000,2400000,2025-09-05
+58,Carlos Pérez,Bucaramanga,Teclado,3,120000,360000,2025-09-14
+59,Laura Gómez,Cali,Webcam,8,250000,2000000,2025-10-14
+60,David Fernandez,Cali,Memoria USB,4,60000,240000,2025-09-01
+61,David Fernandez,Cali,Impresora,4,600000,2400000,2025-10-02
+62,Sofía Hernández,Bucaramanga,Portátil,4,3500000,14000000,2025-10-07
+63,Ana Ruiz,Barranquilla,Audífonos,7,150000,1050000,2025-09-19
+64,Juan Morales,Medellín,Disco Duro,2,300000,600000,2025-10-01
+65,Carlos Pérez,Barranquilla,Audífonos,6,150000,900000,2025-10-02
+66,David Fernandez,Barranquilla,Mouse,10,40000,400000,2025-10-30
+67,Juan Morales,Cali,Teclado,2,120000,240000,2025-09-03
+68,Ana Ruiz,Medellín,Impresora,6,600000,3600000,2025-10-13
+69,Carlos Pérez,Cali,Tablet,1,1200000,1200000,2025-10-09
+70,David Fernandez,Bogotá,Impresora,9,600000,5400000,2025-09-10
+71,Sofía Hernández,Barranquilla,Memoria USB,8,60000,480000,2025-09-26
+72,Sofía Hernández,Medellín,Impresora,4,600000,2400000,2025-09-04
+73,Ana Ruiz,Medellín,Monitor,1,900000,900000,2025-10-16
+74,Carlos Pérez,Medellín,Audífonos,1,150000,150000,2025-09-28
+75,Juan Morales,Barranquilla,Portátil,5,3500000,17500000,2025-09-20
+76,Sofía Hernández,Medellín,Teclado,10,120000,1200000,2025-10-14
+77,Juan Morales,Cali,Tablet,9,1200000,10800000,2025-09-25
+78,Sofía Hernández,Bucaramanga,Teclado,7,120000,840000,2025-10-25
+79,Ana Ruiz,Medellín,Webcam,5,250000,1250000,2025-09-17
+80,Ana Ruiz,Bucaramanga,Mouse,1,40000,40000,2025-09-29
+81,Juan Morales,Bogotá,Monitor,6,900000,5400000,2025-10-10
+82,Sofía Hernández,Bogotá,Teclado,6,120000,720000,2025-09-03
+83,Juan Morales,Cali,Monitor,1,900000,900000,2025-09-27
+84,Juan Morales,Barranquilla,Audífonos,4,150000,600000,2025-10-07
+85,Ana Ruiz,Medellín,Audífonos,4,150000,600000,2025-10-01
+86,Ana Ruiz,Bogotá,Webcam,4,250000,1000000,2025-09-08
+87,Ana Ruiz,Bucaramanga,Tablet,6,1200000,7200000,2025-10-14
+88,Ana Ruiz,Barranquilla,Impresora,2,600000,1200000,2025-10-06
+89,Juan Morales,Medellín,Memoria USB,4,60000,240000,2025-10-13
+90,David Fernandez,Cali,Disco Duro,7,300000,2100000,2025-09-24
+91,Juan Morales,Cali,Teclado,2,120000,240000,2025-10-19
+92,Carlos Pérez,Medellín,Webcam,8,250000,2000000,2025-09-20
+93,Juan Morales,Cali,Tablet,1,1200000,1200000,2025-09-10
+94,Ana Ruiz,Cali,Disco Duro,6,300000,1800000,2025-09-04
+95,Laura Gómez,Medellín,Impresora,5,600000,3000000,2025-10-06
+96,Carlos Pérez,Cali,Teclado,6,120000,720000,2025-10-14
+97,David Fernandez,Medellín,Mouse,10,40000,400000,2025-10-11
+98,Juan Morales,Medellín,Teclado,4,120000,480000,2025-09-07
+99,Laura Gómez,Bucaramanga,Portátil,4,3500000,14000000,2025-09-14
+100,David Fernandez,Cali,Webcam,4,250000,1000000,2025-10-17
