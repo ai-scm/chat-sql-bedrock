@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual envs
+venv/
+.envrc
+
+# Datos sensibles / locales
+.env
+
+# VS Code / OS
+.vscode/
+.DS_Store
+
+# Exportaciones generadas por la app
+app/data/exports/
